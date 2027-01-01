@@ -1,0 +1,22 @@
+{
+  "challenge": "redis",
+  "version": "1.0",
+  "stages": {
+    "ping": {
+      "passedAt": "2027-01-01T02:41:40Z",
+      "commit": "0c6123fb2e57e1d340a23a1a80f8ce174fdc1235"
+    },
+    "echo": {
+      "passedAt": "2027-01-01T02:41:40Z",
+      "commit": "0c6123fb2e57e1d340a23a1a80f8ce174fdc1235"
+    },
+    "get": {
+      "passedAt": "2027-01-01T02:41:40Z",
+      "commit": "0c6123fb2e57e1d340a23a1a80f8ce174fdc1235"
+    },
+    "set": {
+      "passedAt": "2027-01-01T02:41:40Z",
+      "commit": "0c6123fb2e57e1d340a23a1a80f8ce174fdc1235"
+    }
+  }
+}
