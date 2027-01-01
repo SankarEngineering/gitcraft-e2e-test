@@ -17,6 +17,18 @@
     "set": {
       "passedAt": "2027-01-01T02:41:40Z",
       "commit": "0c6123fb2e57e1d340a23a1a80f8ce174fdc1235"
+    },
+    "expiry": {
+      "passedAt": "2027-01-01T02:43:26Z",
+      "commit": "d742a88cc8e4e46e5a394f2d9539e7d4ddd32cf4"
+    },
+    "multiple-commands": {
+      "passedAt": "2027-01-01T02:43:26Z",
+      "commit": "d742a88cc8e4e46e5a394f2d9539e7d4ddd32cf4"
+    },
+    "persistence": {
+      "passedAt": "2027-01-01T02:43:26Z",
+      "commit": "d742a88cc8e4e46e5a394f2d9539e7d4ddd32cf4"
     }
   }
 }
