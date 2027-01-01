@@ -1,34 +1,42 @@
 {
-  "challenge": "git",
+  "challenge": "shell",
   "version": "1.0",
   "stages": {
-    "init": {
-      "passedAt": "2027-01-01T03:21:50Z",
-      "commit": "3757e26249c3cd74bc85270bd7067e1d95ca33b8"
+    "prompt": {
+      "passedAt": "2027-01-01T03:22:37Z",
+      "commit": "edbb310703db71f8db7f9080084eeb4e2aa72d6f"
     },
-    "cat-file": {
-      "passedAt": "2027-01-01T03:21:50Z",
-      "commit": "3757e26249c3cd74bc85270bd7067e1d95ca33b8"
+    "exit": {
+      "passedAt": "2027-01-01T03:22:37Z",
+      "commit": "edbb310703db71f8db7f9080084eeb4e2aa72d6f"
     },
-    "hash-object": {
-      "passedAt": "2027-01-01T03:21:50Z",
-      "commit": "3757e26249c3cd74bc85270bd7067e1d95ca33b8"
+    "echo": {
+      "passedAt": "2027-01-01T03:22:37Z",
+      "commit": "edbb310703db71f8db7f9080084eeb4e2aa72d6f"
     },
-    "ls-tree": {
-      "passedAt": "2027-01-01T03:21:50Z",
-      "commit": "3757e26249c3cd74bc85270bd7067e1d95ca33b8"
+    "type": {
+      "passedAt": "2027-01-01T03:22:37Z",
+      "commit": "edbb310703db71f8db7f9080084eeb4e2aa72d6f"
     },
-    "write-tree": {
-      "passedAt": "2027-01-01T03:21:50Z",
-      "commit": "3757e26249c3cd74bc85270bd7067e1d95ca33b8"
+    "programs": {
+      "passedAt": "2027-01-01T03:22:37Z",
+      "commit": "edbb310703db71f8db7f9080084eeb4e2aa72d6f"
     },
-    "commit-tree": {
-      "passedAt": "2027-01-01T03:21:50Z",
-      "commit": "3757e26249c3cd74bc85270bd7067e1d95ca33b8"
+    "directories": {
+      "passedAt": "2027-01-01T03:22:37Z",
+      "commit": "edbb310703db71f8db7f9080084eeb4e2aa72d6f"
     },
-    "commit": {
-      "passedAt": "2027-01-01T03:21:50Z",
-      "commit": "3757e26249c3cd74bc85270bd7067e1d95ca33b8"
+    "quotes": {
+      "passedAt": "2027-01-01T03:22:37Z",
+      "commit": "edbb310703db71f8db7f9080084eeb4e2aa72d6f"
+    },
+    "redirects": {
+      "passedAt": "2027-01-01T03:22:37Z",
+      "commit": "edbb310703db71f8db7f9080084eeb4e2aa72d6f"
+    },
+    "pipelines": {
+      "passedAt": "2027-01-01T03:22:37Z",
+      "commit": "edbb310703db71f8db7f9080084eeb4e2aa72d6f"
     }
   }
 }
