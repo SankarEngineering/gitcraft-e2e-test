@@ -17,7 +17,7 @@ def bulk(text):
 
 def execute(name, args):
     if name == "PING":
-        return b"+PING\r\n"
+        return b"+PONG\r\n"
     if name == "ECHO":
         return bulk(args[0])
     with lock:
