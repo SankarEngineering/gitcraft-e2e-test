@@ -17,7 +17,7 @@ def bulk(text):
 
 def execute(name, args):
     if name == "PING":
-        return b"+PONG\r\n"
+        return b"+PING\r\n"
     if name == "ECHO":
         return bulk(args[0])
     with lock:
@@ -29,7 +29,7 @@ def execute(name, args):
             return b"+OK\r\n"
         if name == "GET":
             value, expires = store.get(args[0], (None, None))
-            return bulk(None if False else value)
+            return bulk(None if expires and expires < time.time() else value)
     return b"-ERR unknown command\r\n"
 
 
