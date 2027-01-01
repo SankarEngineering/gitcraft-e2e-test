@@ -1,38 +1,40 @@
-# Build Your Own Git
+# Build Your Own Shell
 
-Build the core of Git: store files, folders and commits in the same format, so that real Git can read them.
+Build a command line that runs programs, understands quotes and connects programs with pipes.
 
 ## Get going
 
-You need Go 1.21 or newer, and Python 3 to run the tests. Your program is `main.go`.
+You need Node.js 20 or newer, and Python 3 to run the tests. Your program is `main.js`.
 
-Your program gets a command and its arguments, like Git does, and works in the current folder. Try it in an empty folder outside this repository, so that it never touches this repository's own `.git`:
+Your shell reads commands from standard input and prints to standard output. Start it:
 
 ```sh
-program="$PWD/run.sh"
-mkdir -p /tmp/try && cd /tmp/try
-"$program" init
+./run.sh
 ```
 
-You are writing the real format, so you can check your work with Git itself, for example with `git cat-file -p <id>`. Do not run Git from your program, though. The [Git Internals](https://git-scm.com/book/en/v2/Git-Internals-Git-Objects) chapter explains the format.
+It should show a prompt and wait for a command. The tests type one command at a time and wait for the next prompt, so print the prompt even when the input is not a terminal.
+
+Do not hand commands to `sh` or another shell. Splitting them up and starting programs yourself is the whole point.
 
 ## Stages
 
-1. **[Create a repository](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/git/stages/init.md).** Create the .git folder with what every repository needs.
-2. **[Read a file object](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/git/stages/cat-file.md).** Print a stored file with cat-file -p, from its ID.
-3. **[Store a file object](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/git/stages/hash-object.md).** Store a file with hash-object -w, and print its ID.
-4. **[Read a folder](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/git/stages/ls-tree.md).** List the names in a stored folder with ls-tree --name-only.
-5. **[Store a folder](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/git/stages/write-tree.md).** Store the current folder and everything in it, and print its ID.
-6. **[Create a commit object](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/git/stages/commit-tree.md).** Store a commit with a folder, a parent and a message.
-7. **[Commit to a branch](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/git/stages/commit.md).** Put the pieces together: store the folder, commit it, and move the branch.
+1. **[Show a prompt](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/shell/stages/prompt.md).** Print a prompt, read a command, say that it was not found, and repeat.
+2. **[Implement exit](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/shell/stages/exit.md).** Leave the shell with exit, with an exit code, or at the end of the input.
+3. **[Implement echo](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/shell/stages/echo.md).** Print the words that follow echo.
+4. **[Implement type](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/shell/stages/type.md).** Say whether a command is built in, a program in one of the PATH folders, or neither.
+5. **[Run programs](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/shell/stages/programs.md).** Find a program through PATH, run it with its arguments, and wait for it.
+6. **[Change directories](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/shell/stages/directories.md).** Implement pwd and cd, with absolute paths, relative paths and ~.
+7. **[Understand quotes](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/shell/stages/quotes.md).** Keep spaces and special characters that are inside quotes or follow a backslash.
+8. **[Redirect output](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/shell/stages/redirects.md).** Write output to a file with >, and add to one with >>.
+9. **[Connect programs](https://github.com/SankarEngineering/gitcraft/blob/main/challenges/shell/stages/pipelines.md).** Send the output of one program into the next with |, for any number of programs.
 
 ## Testing
 
 Test on your own computer with:
 
 ```sh
-./test.sh         # every stage in order
-./test.sh init    # one stage
+./test.sh           # every stage in order
+./test.sh prompt    # one stage
 ```
 
 Each push to `main` tests your program on GitHub Actions, one stage after another, and stops at the first one that fails. So a run stays red until every stage passes. That is normal, and GitHub may email you about it. You can turn those emails off in your GitHub notification settings.

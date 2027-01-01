@@ -7,9 +7,9 @@ concurrency:
   group: gitcraft
   cancel-in-progress: true
 jobs:
-  git:
+  shell:
     # The template itself is unfinished on purpose, so only test repos made from it.
     if: ${{ !github.event.repository.is_template }}
     permissions:
       contents: write
-    uses: SankarEngineering/gitcraft/.github/workflows/git.yml@v1
+    uses: SankarEngineering/gitcraft/.github/workflows/shell.yml@v1
